@@ -107,11 +107,10 @@ export default function Attorneys() {
               <button
                 key={filter}
                 onClick={() => setActiveFilter(filter)}
-                className={`px-4 md:px-6 py-2 md:py-3 text-sm md:text-base transition-all ${
-                  activeFilter === filter
+                className={`px-4 md:px-6 py-2 md:py-3 text-sm md:text-base transition-all ${activeFilter === filter
                     ? "bg-[var(--midnight-navy)] text-white"
                     : "bg-white border border-[var(--border)] text-[var(--dark-charcoal)] hover:border-[var(--brass-gold)]"
-                }`}
+                  }`}
               >
                 {filter}
               </button>

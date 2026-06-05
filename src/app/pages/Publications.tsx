@@ -108,11 +108,10 @@ export default function Publications() {
                 <button
                   key={category}
                   onClick={() => setSelectedCategory(category)}
-                  className={`px-5 py-3 text-sm transition-all ${
-                    selectedCategory === category
-                      ? "bg-[var(--midnight-navy)] text-white"
-                      : "bg-white border border-[var(--border)] text-[var(--dark-charcoal)] hover:border-[var(--brass-gold)]"
-                  }`}
+                  className={`px-5 py-3 text-sm transition-all ${selectedCategory === category
+                    ? "bg-[var(--midnight-navy)] text-white"
+                    : "bg-white border border-[var(--border)] text-[var(--dark-charcoal)] hover:border-[var(--brass-gold)]"
+                    }`}
                 >
                   {category}
                 </button>

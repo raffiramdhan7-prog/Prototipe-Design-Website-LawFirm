@@ -35,11 +35,10 @@ export default function Navbar() {
                 <Link
                   key={item.path}
                   to={item.path}
-                  className={`text-sm transition-colors whitespace-nowrap ${
-                    location.pathname === item.path
+                  className={`text-sm transition-colors whitespace-nowrap ${location.pathname === item.path
                       ? "text-[var(--brass-gold)]"
                       : "text-[var(--dark-charcoal)] hover:text-[var(--brass-gold)]"
-                  }`}
+                    }`}
                 >
                   {item.label}
                 </Link>
