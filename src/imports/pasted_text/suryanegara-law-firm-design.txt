@@ -1,0 +1,113 @@
+Design a complete multi-page website for a prestigious Indonesian law firm called "Suryanegara & Partners Law Office" in Figma. The overall feel is highly authoritative, prestigious, secure, possessing uncompromising integrity, and commanding. This website should make corporate clients and high-net-worth individuals feel their legal matters are protected by the country's sharpest legal minds.
+
+DESIGN DIRECTION:
+
+Color palette: Deep Midnight Navy (#0F172A) as primary (symbolizing trust, security, and absolute stability), Rich Brass Gold (#C5A880) as accent (symbolizing prestige, high justice, and heritage), ultra-clean Off-White (#F8FAFC) for background canvas, and rich Dark Charcoal (#111827) for high-contrast typography.
+
+Typography: Sharp, commanding Serif / clean Sans-serif hybrid. Elegant Serif for headings (like Playfair Display, Cinzel, or Merriweather) to establish traditional authority, and highly readable, sharp Sans-serif for body text and articles (like Inter, Roboto, or Montserrat).
+
+Style: Highly professional, formal, prestigious, secure, with clean borders, generous white space (giving a premium/exclusive gallery feel), and sharp-cornered visual elements. Use high-quality photography placeholders depicting elegant wood-paneled law offices, legal scales, gavel details, and attorneys in sharp corporate attire.
+
+All content in Bahasa Indonesia.
+
+PAGES TO DESIGN:
+
+--- PAGE 1: HOME (BERANDA) ---
+
+Navbar: Logo "Suryanegara & Partners" + menu items (Beranda, Tentang Kami, Bidang Keahlian, Tim Advokat, Publikasi, Kontak) + CTA button "Jadwalkan Konsultasi" in solid Midnight Navy with Gold hover border state.
+
+Hero section: Split layout (Grid 6-6).
+
+Left: Bold headline "Perlindungan Hukum Mutlak, Integritas Tanpa Kompromi", subtext explaining their expert corporate counsel and strategic litigation services, and two CTA buttons: "Hubungi Advokat Kami" and "Pelajari Bidang Keahlian".
+
+Right: A high-end, professional group portrait placeholder of the founding partners in corporate legal attire inside an elegant law library.
+
+Credentials & Badges (Trust Signals): A subtle row of 4-5 gray-gold badges showing official legal affiliations in Indonesia (e.g., PERADI, HKHPM, AKPI style badges) to build instant professional credibility.
+
+Stats section: 4 structured card highlights in a row with thin brass-gold borders:
+
+"1.200+ Kasus Terselesaikan", "25+ Advokat Spesialis", "95% Tingkat Keberhasilan", "15+ Tahun Reputasi Teruji".
+
+About preview section: 2-column layout.
+
+Left: Large premium photo of a strategic legal defense meeting in a high-tech boardroom.
+
+Right: Brief introduction to the firm's core philosophy ("Keadilan, Kepastian Hukum, dan Kepercayaan"), short copy, and a "Selengkapnya Tentang Kami" button with a gold arrow.
+
+Practice Areas highlights: A 3-card grid showcasing main legal practices:
+
+"Hukum Korporasi & Investasi", "Litigasi Perdata & Pidana siber", "Hubungan Industrial & Ketenagakerjaan". Each card has an elegant thin-line legal icon (e.g., scales of justice, gavel, document seal), bold title, short descriptive paragraph, and a "Pelajari Selengkapnya" link.
+
+Testimonial / Client Quote section: A minimal, highly prestigious layout displaying 2 anonymous or masked high-profile corporate testimonials (e.g., "Direktur Utama PT Energi Nusantara Tbk") prioritizing extreme client confidentiality.
+
+Call-to-Action (CTA) Banner: Full-width Deep Navy background with a subtle gold geometric outline pattern, bold text "Butuh Perlindungan Hukum Strategis untuk Bisnis Anda?", and a prominent "Jadwalkan Sesi Pertama" button.
+
+Footer: Dark Slate background. Logo, brief legal disclaimer (stating this website is for informational purposes only and does not constitute formal legal advice), office physical addresses (Jakarta & Surabaya), active social media links (LinkedIn, YouTube), professional credentials, and copyright.
+
+--- PAGE 2: TENTANG KAMI (ABOUT US) ---
+
+Hero: Minimalist page title "Tentang Kami" with a sophisticated dark navy overlay on a law library background.
+
+History / Milestone Timeline: Vertical timeline showing the growth of Suryanegara & Partners from its founding year, expansion of partners, opening of branches, to historic landmark case victories. Each milestone features a year badge in Gold.
+
+Vision & Mission: 2-column layout. Left side for Vision (large elegant serif typography), right side for Mission (structured list with gold bullet points).
+
+Meet the Leadership Team: A grid of executive profiles (Managing Partners, Senior Advisors) with their professional photos, name, role, LinkedIn icon, and brief credential highlights.
+
+Core Values: 4 pillars using interactive-looking card tiles: "Integritas Tanpa Batas", "Profesionalisme Mutlak", "Kerahasiaan Klien Terjamin", "Keadilan Berkelanjutan".
+
+--- PAGE 3: BIDANG KEAHLIAN (PRACTICE AREAS) ---
+
+Page title hero section.
+
+Practice Areas Grid (3x2 format): 6 comprehensive program/service cards. Each card includes a professional legal icon, service name, a 3-sentence scope description, target client (e.g., "Cocok untuk: Perusahaan Multinasional, BUMN, & Founder Startup"), and an "Ajukan Konsultasi Kasus" button.
+
+Areas to include: Corporate Law & M&A, Commercial Litigation, Intellectual Property Rights (HAKI), Employment & Industrial Relations, Arbitration & Dispute Resolution, Insolvency & Restructuring (Kepailitan).
+
+Client Impact Metrics: Visual layout displaying the average positive financial and legal impact generated for clients (e.g., "99% Kepatuhan Regulasi Perusahaan", "Rp 12T+ Nilai Transaksi Korporasi yang Dikawal").
+
+--- PAGE 4: TIM ADVOKAT (OUR ATTORNEYS) ---
+
+Page title hero with high-impact subtitle: "Didukung oleh Advokat Spesialis dan Praktisi Hukum Senior Berpengalaman".
+
+Filter Tabs: Semua, Partners, Senior Associates, Associates, Of Counsel.
+
+Attorney Profile Cards (Grid 3-column): Professional photos of attorneys in sharp suits.
+
+Each card shows: Portrait photo, Full Name with academic titles (e.g., "Dr. Adisuryo Suryanegara, S.H., LL.M."), Position (e.g., "Senior Managing Partner"), Expertise Tags (e.g., "Corporate M&A, Arbitration"), and a direct link "Lihat Profil Hukum Lengkap".
+
+Professional Credentials Sidebar: Dedicated visual block detailing the academic background, published books, and certifications of the partners.
+
+--- PAGE 5: PUBLIKASI & EDUKASI (RESOURCES) ---
+
+Page title hero.
+
+Featured Article: A large, horizontal card spanning full width showing the latest critical legal update (e.g., "Analisis Implikasi Hukum Pajak dan Ketenagakerjaan terhadap UU Cipta Kerja Terbaru 2026").
+
+Article Grid (3-column): High-quality educational articles covering tax planning, corporate governance, and litigation guides. Each card has a loading-state image placeholder, category tag (e.g., "Opini Hukum", "Regulasi Baru"), title, read time, and publish date.
+
+Search & Filter bar to find articles by legal topics.
+
+--- PAGE 6: HUBUNGI KAMI & JANJI TEMU (CONTACT) ---
+
+Page title hero.
+
+2-Column interactive layout:
+
+Left Side (Consultation Booking Form): Fields for Nama Lengkap, Nama Perusahaan (Optional), Email Bisnis, Nomor WhatsApp Aktif, Kategori Kasus (Dropdown: Korporasi, Perdata, Ketenagakerjaan, Kepailitan, dll), Deskripsi Masalah Singkat (Textarea), and a secure button "Ajukan Pertemuan Terjadwal".
+
+Right Side: Information blocks containing Google Maps embed placeholder of SCBD Jakarta office, operational hours, secure corporate email, official legal hotline, and a direct link to book a secure physical meeting.
+
+Sticky Floating Contact Button: At the bottom-right corner of all pages with the text label "Hubungi Hotline Advokat" popping up on hover.
+
+GLOBAL COMPONENTS & FIGMA SPECIFICS:
+
+Use Auto Layout on all components (Navbar, buttons, cards, list items) to ensure responsiveness.
+
+Set up a clear Local Styles Library for Colors (Primary Midnight Navy, Accent Brass Gold, Warm Cream, Dark Charcoal, Borders/Grays).
+
+Set up a Text Styles Hierarchy matching the typography guidelines.
+
+Hover states must be clearly designed for all buttons, navigation items, and cards (e.g., cards slightly lifting up with a soft shadow effect, buttons transitioning color).
+
+Mobile responsive guidelines (desktop 1440px grid vs mobile 375px grid layout annotations) noted adjacent to the frames.
